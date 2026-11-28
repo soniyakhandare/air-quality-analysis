@@ -1,17 +1,17 @@
-- Air Quality Analysis
-- Project Overview
+#  Air Quality Analysis
+## Project Overview
 
 This project focuses on Exploratory Data Analysis (EDA) of the Air Quality UCI Dataset using Python. The main objective is to analyse air pollution patterns, investigate data quality, and explore relationships between different air-quality variables and weather conditions.
 
 The project involves data cleaning, missing value analysis, data visualisation, outlier detection, correlation analysis, and time-based trend analysis.
 
-- Dataset
+## Dataset
 
 This project uses the Air Quality UCI Dataset, which contains hourly air-quality measurements and weather information collected from an air-quality monitoring system.
 
 The original dataset is available in both CSV and Excel formats in this repository.
 
-- Tools and Technologies
+## Tools and Technologies
 
 The following tools and libraries were used:
 
@@ -59,7 +59,7 @@ Air-Quality-Analysis/
 ├── AirQualityUCI 1.xlsx
 └── README.md
 
-- Future Improvements
+## Future Improvements
 
 The following improvements can be explored in the future:
 
@@ -72,6 +72,6 @@ Develop interactive dashboards for better visualisation.
 
 The objective of this project is to gain practical experience in Data Analytics and Exploratory Data Analysis while understanding air pollution patterns through data-driven techniques.
 
-- Author
+## Author
 
 Created as a learning project in Data Analytics and Machine Learning.
